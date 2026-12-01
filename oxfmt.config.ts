@@ -6,6 +6,8 @@ export default defineConfig({
     'dev-dist',
     '.local',
     '.claude',
+    '.requirements',
+    'CLAUDE.md',
     '.agent',
     '.agents',
     '.codex',

@@ -82,10 +82,13 @@
     "**/*.log",
     "**/*.spec.ts",
     "**/*.test.ts",
+    "**/.claude/**",
+    "**/.requirements/**",
     "**/__tests__/**",
     "**/dist/**",
     "**/icons/**",
     "**/node_modules/**",
+    "CLAUDE.md",
     "pnpm-lock.yaml"
   ]
 }

@@ -1,0 +1,8 @@
+需求
+1. 分析介绍当前项目的技术栈和功能。结果保存在 .requirements/md/info/info.md
+2. 分析一下，后续再这个框架项目上做二次开发应该遵循的原则和注意事项；开发过程中，打包、热部署等相关的命令操作文档。结果保存在 .requirements/md/info/dev-deploy.md
+1. 分析说明一次路由请求的完整的运行周期。结果保存在 .requirements/md/info/route-cycle.md
+2. 详细介绍一下系统是如何配合后端接口完成一次页面渲染的。结果保存在 .requirements/md/info/api-page.md
+
+本次忽略以下所有需求描述
+

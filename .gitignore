@@ -54,7 +54,8 @@ vite.config.ts.*
 # AI
 .agent
 .agents
-.claude
+# .claude 目录整体纳入版本管理，仅忽略本地个人覆盖配置
+.claude/settings.local.json
 .codex
 skills-lock.json
 .atomcode
